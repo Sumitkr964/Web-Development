@@ -21,6 +21,10 @@ const App = () => {
     console.log('Mouse entered!!!');
   }
 
+  function DoubleClick(a) {
+    console.log('Double clicked !!!');
+  }
+
   return (
     <div>
       <Navbar title='iphone' color='red' links={['home','iphone','ipad','mac','about us']} />
@@ -47,6 +51,15 @@ const App = () => {
         className='active:scale-95 bg-emerald-600 text-white px-6 py-3 rounded font-bold m-2 mt-7 '
       >Enter Mouse
       </button>
+
+      <button
+        onDoubleClick={function(){
+          DoubleClick()
+        }}
+        className='active:scale-95 bg-emerald-600 text-white px-6 py-3 rounded font-bold m-2 mt-7 '
+      > Double Click
+      </button>
+
 
     </div>
   )
