@@ -9,7 +9,7 @@ return (
         <img
             src={props.users.profile}
             alt="Profile"
-            className='w-28 h-28 rounded-full object-cover border-4 border-gray-100 mx-auto'
+            className='w-25 h-25 rounded-full object-cover border-4 border-gray-100 mx-auto'
         />
 
         {/* User Details */}
