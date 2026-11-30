@@ -8,7 +8,7 @@ const App = () => {
     {
       fullName: "Tony Stark",
       title: "Iron Man",
-      profile: "https://upload.wikimedia.org/wikipedia/en/e/e0/Iron_Man_bleeding_edge.jpg",
+      profile: "https://commons.wikimedia.org/wiki/Special:FilePath/DSC09902_-_Tony_Stark_as_Iron_Man_(37081230641).jpg",
       coverImage: "https://upload.wikimedia.org/wikipedia/en/3/30/Iron_Man_%282008_film%29_poster.jpg",
       likesCount: 12500,
       postCount: 320,
@@ -18,7 +18,7 @@ const App = () => {
     {
       fullName: "Steve Rogers",
       title: "Captain America",
-      profile: "https://upload.wikimedia.org/wikipedia/en/9/91/CaptainAmerica109.jpg",
+      profile: "https://commons.wikimedia.org/wiki/Special:FilePath/Chris_Evans_as_Steve_Rogers_aka_Captain_America_(34407349161).jpg",
       coverImage: "https://upload.wikimedia.org/wikipedia/en/5/55/Captain_America_The_First_Avenger_poster.jpg",
       likesCount: 10400,
       postCount: 280,
@@ -38,7 +38,7 @@ const App = () => {
     {
       fullName: "Bruce Wayne",
       title: "Batman",
-      profile: "https://upload.wikimedia.org/wikipedia/en/1/1b/Batman_DC_Comics.png",
+      profile: "https://commons.wikimedia.org/wiki/Special:FilePath/DSC09914_-_Batman_(36386566584).jpg",
       coverImage: "https://upload.wikimedia.org/wikipedia/en/8/8a/Dark_Knight.jpg",
       likesCount: 14300,
       postCount: 390,
@@ -48,7 +48,7 @@ const App = () => {
     {
       fullName: "Peter Parker",
       title: "Spider-Man",
-      profile: "https://upload.wikimedia.org/wikipedia/en/0/0c/Spiderman50.jpg",
+      profile: "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Parker_is_Spider-Man_(13954872687).jpg",
       coverImage: "https://upload.wikimedia.org/wikipedia/en/f/f9/Spider-Man_Homecoming_poster.jpg",
       likesCount: 16200,
       postCount: 450,
