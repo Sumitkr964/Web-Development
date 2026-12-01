@@ -22,7 +22,7 @@ const App = () => {
       coverImage: "https://upload.wikimedia.org/wikipedia/en/5/55/Captain_America_The_First_Avenger_poster.jpg",
       likesCount: 10400,
       postCount: 280,
-      viewsCount: 870000,
+      viewsCount: 860000,
       followed: false
     },
     {
@@ -32,7 +32,7 @@ const App = () => {
       coverImage: "https://upload.wikimedia.org/wikipedia/en/9/95/Thor_%282011_film%29_poster.jpg",
       likesCount: 15800,
       postCount: 410,
-      viewsCount: 1120000,
+      viewsCount: 1110000,
       followed: true
     },
     {
@@ -41,7 +41,7 @@ const App = () => {
       profile: "https://commons.wikimedia.org/wiki/Special:FilePath/DSC09914_-_Batman_(36386566584).jpg",
       coverImage: "https://upload.wikimedia.org/wikipedia/en/8/8a/Dark_Knight.jpg",
       likesCount: 14300,
-      postCount: 390,
+      postCount: 490,
       viewsCount: 1010000,
       followed: true
     },
@@ -66,7 +66,7 @@ const App = () => {
       followed: true
     },
     {
-      fullName: "Natasha Romanoff",
+      fullName: "Natasha Romanoff", 
       title: "Black Widow",
       profile: "https://upload.wikimedia.org/wikipedia/en/f/f6/Black_Widow_%28Natasha_Romanova%29.png",
       coverImage: "https://upload.wikimedia.org/wikipedia/en/3/3a/Black_Widow_%282021_film%29_poster.jpg",
