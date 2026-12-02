@@ -32,7 +32,7 @@ const App = () => {
       coverImage: "https://upload.wikimedia.org/wikipedia/en/9/95/Thor_%282011_film%29_poster.jpg",
       likesCount: 15800,
       postCount: 410,
-      viewsCount: 1110000,
+      viewsCount: 1210000,
       followed: true
     },
     {
@@ -42,7 +42,7 @@ const App = () => {
       coverImage: "https://upload.wikimedia.org/wikipedia/en/8/8a/Dark_Knight.jpg",
       likesCount: 14300,
       postCount: 490,
-      viewsCount: 1010000,
+      viewsCount: 1050000,
       followed: true
     },
     {
@@ -50,9 +50,9 @@ const App = () => {
       title: "Spider-Man",
       profile: "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Parker_is_Spider-Man_(13954872687).jpg",
       coverImage: "https://upload.wikimedia.org/wikipedia/en/f/f9/Spider-Man_Homecoming_poster.jpg",
-      likesCount: 16200,
+      likesCount: 1200,
       postCount: 450,
-      viewsCount: 1300000,
+      viewsCount: 300000,
       followed: false
     },
     {
@@ -68,9 +68,9 @@ const App = () => {
     {
       fullName: "Natasha Romanoff", 
       title: "Black Widow",
-      profile: "https://upload.wikimedia.org/wikipedia/en/f/f6/Black_Widow_%28Natasha_Romanova%29.png",
+      profile: "https://www.marvel.com/content/1x/blackwidow_lob_crd_06.jpg",
       coverImage: "https://upload.wikimedia.org/wikipedia/en/3/3a/Black_Widow_%282021_film%29_poster.jpg",
-      likesCount: 11900,
+      likesCount: 12900,
       postCount: 260,
       viewsCount: 760000,
       followed: false
@@ -98,7 +98,7 @@ const App = () => {
     {
       fullName: "Barry Allen",
       title: "The Flash",
-      profile: "https://upload.wikimedia.org/wikipedia/en/0/0c/Flash_Family.jpg",
+      profile: "https://commons.wikimedia.org/wiki/Special:FilePath/The_Flash.jpg",
       coverImage: "https://upload.wikimedia.org/wikipedia/en/e/ed/The_Flash_%282023_film%29_poster.jpg",
       likesCount: 9900,
       postCount: 210,
