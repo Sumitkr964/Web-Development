@@ -45,7 +45,7 @@ return (
         </div>
 
         {/* Follow Status */}
-        <button className='w-full bg-blue-600 text-white py-2 rounded-lg font-semibold'>
+        <button className='w-full bg-blue-700 text-white py-2 rounded-lg font-semibold'>
             {props.users.followed ? 'Following' : 'Follow'}
         </button>
 
