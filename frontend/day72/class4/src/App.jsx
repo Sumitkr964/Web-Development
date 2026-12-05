@@ -40,7 +40,7 @@ const App = () => {
         onClick={function(){
           btnClicked()
         }}
-        className='active:scale-95 bg-emerald-500 text-white px-6 py-3 rounded font-bold m-2 mt-7 '
+        className='active:scale-95 bg-emerald-600 text-white px-6 py-3 rounded font-bold m-2 mt-7 '
       >Click Me
       </button>
 
@@ -48,7 +48,7 @@ const App = () => {
         onMouseEnter={function(){
           mouseEnter()
         }}
-        className='active:scale-95 bg-emerald-500 text-white px-6 py-3 rounded font-bold m-2 mt-7 '
+        className='active:scale-95 bg-emerald-600 text-white px-6 py-3 rounded font-bold m-2 mt-7 '
       >Enter Mouse
       </button>
 
@@ -56,7 +56,7 @@ const App = () => {
         onDoubleClick={function(){
           DoubleClick()
         }}
-        className='active:scale-95 bg-emerald-500 text-white px-6 py-3 rounded font-bold m-2 mt-7 '
+        className='active:scale-95 bg-emerald-600 text-white px-6 py-3 rounded font-bold m-2 mt-7 '
       > Double Click
       </button>
 
