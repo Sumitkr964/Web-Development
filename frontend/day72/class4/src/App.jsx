@@ -27,9 +27,9 @@ const App = () => {
 
   return (
     <div>
-      <Navbar title='iphone' color='red' links={['home','iphone','ipad','mac','about us']} />
+      <Navbar title='iphone' color='red' links={['home','iphone','ipad','mac','contact',' about us']} />
       <Navbar title='sheryians' color='green' links={['home','courses','bootcamp','contact']} />
-      <Navbar title='aktu' color='blue' links={['ERP','exam','circular','contact','about us']} />
+      <Navbar title='aktu' color='blue' links={['erp','exam','circular','contact','about us']} />
 
 
       {user2.gender == 'male'? <Men/> : <Women/> }
