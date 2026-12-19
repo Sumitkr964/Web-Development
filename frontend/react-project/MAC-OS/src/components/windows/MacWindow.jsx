@@ -4,7 +4,14 @@ import "./window.scss"
 
 const MacWindows = ({children}) => {
   return (
-    <Rnd>
+    <Rnd
+    default={{
+                width: "45vw",
+                height: "70vh",
+                x: 300,
+                y: 50
+            }}
+    >
         <div className="window">
             <div className="nav">
                 <div className="dots">
