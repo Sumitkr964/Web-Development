@@ -13,7 +13,7 @@
   display: flex;
   gap: 1rem;
   align-items: center;
-  border-bottom: 1px solid rgba(245, 245, 245, 0.24);
+  border-bottom: 1px solid rgba(168, 168, 168, 0.24);
 }
 .window .nav .dots {
   display: flex;
@@ -36,4 +36,11 @@
 }
 .window .main-content {
   height: 100%;
+}
+.window *::-webkit-scrollbar {
+  width: 8px;
+}
+.window *::-webkit-scrollbar-thumb {
+  background-color: rgba(168, 168, 168, 0.4);
+  border-radius: 4px;
 }/*# sourceMappingURL=window.css.map */
