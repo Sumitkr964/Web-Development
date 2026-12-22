@@ -27,6 +27,7 @@
 }
 .window .nav .dots .red {
   background-color: #eb3535;
+  cursor: default;
 }
 .window .nav .dots .yellow {
   background-color: rgb(247, 247, 81);

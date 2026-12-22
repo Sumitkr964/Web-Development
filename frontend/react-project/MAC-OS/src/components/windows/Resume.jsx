@@ -2,9 +2,9 @@ import React from 'react'
 import MacWindows from './MacWindow'
 import "./resume.scss"
 
-const Resume = () => {
+const Resume = ({windowName, setWindowsState}) => {
   return (
-    <MacWindows>
+    <MacWindows windowsState ={windowsState} setWindowsState={setWindowsState}>
         <div className="resume-window">
             <iframe src='/resume.pdf' style={{ border: "none" }} ></iframe>
         </div>
