@@ -2,14 +2,16 @@ import React from 'react'
 import { Rnd } from "react-rnd";
 import "./window.scss"
 
+
 const MacWindows = ({children, width="45vw",height="70vh", windowName, setWindowsState}) => {
   return (
     <Rnd
     default={{
                 width: width,
                 height: height,
-                x: 300,
+                x: Math.floor(Math.random()*100)+300 ,
                 y: 50
+                
             }}
     >
         <div className="window">
