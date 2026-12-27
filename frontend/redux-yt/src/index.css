@@ -14,10 +14,11 @@ body {
 
 h1{
   margin: 5px;
-  font-size: 50px;
+  font-size: 80px;
 }
 
 button, input{
   padding: 10px 20px;
   margin: 5px;
+  cursor: pointer;
 }

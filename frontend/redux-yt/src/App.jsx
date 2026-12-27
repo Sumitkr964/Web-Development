@@ -42,8 +42,7 @@ const App = () => {
         Increase by Amount
       </button>
 
-      <br />
-      <br />
+      <br /><br />
 
       <input
         value={num}
