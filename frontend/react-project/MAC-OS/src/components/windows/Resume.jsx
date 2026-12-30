@@ -8,7 +8,7 @@ const Resume = ({ windowName, windowsState, setWindowsState }) => {
         <div className="resume-window">
             <iframe
               src="/resume.pdf#toolbar=0&navpanes=0"
-              title="My Resume"
+              title="Resume"
             />
         </div>
     </MacWindows>

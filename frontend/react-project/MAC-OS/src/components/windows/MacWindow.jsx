@@ -9,7 +9,7 @@ const MacWindows = ({children, width="45vw",height="70vh", windowName, setWindow
     default={{
                 width: width,
                 height: height,
-                x: Math.floor(Math.random()*100)+300 ,
+                x: Math.floor(Math.random()*500) + 100 ,
                 y: 50
                 
             }}
